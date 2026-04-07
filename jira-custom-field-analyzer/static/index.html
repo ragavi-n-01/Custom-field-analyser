@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jira Custom Field Analyzer</title>
+
+<!-- ✅ External CSS (CSP SAFE) -->
+<!-- <link rel="stylesheet" href="styles.css" /> -->
+
+</head>
+<body>
+
+<h1><span class="icon">🔍</span> Custom Field Analyzer</h1>
+<p class="subtitle">AI-powered analysis of your Jira custom fields using GPT-4o</p>
+
+<div id="alertBox" class="alert"></div>
+
+<div class="card" id="configCard">
+  <div class="card-title">⚙️ Configuration</div>
+
+  <div class="bridge-status" id="bridgeStatus">
+    ⏳ Connecting to Forge runtime...
+  </div>
+
+  <!-- ✅ FIXED: removed inline style -->
+  <p class="note mb-14">
+    OpenAI API key is read from Forge environment variables.<br>
+    Set it once in terminal: <code>forge variables set --encrypt OPENAI_API_KEY sk-...</code>
+  </p>
+
+  <label class="checkbox-row">
+    <input type="checkbox" id="uploadToConfluence" />
+    <span>Also upload report to Confluence</span>
+  </label>
+
+  <div class="confluence-extra" id="confluenceExtra">
+    <div class="row">
+      <div>
+        <label>Confluence Space</label>
+        <select id="confluenceSpace">
+          <option value="">Loading spaces...</option>
+        </select>
+      </div>
+      <div>
+        <label>Page Title</label>
+        <input type="text" id="confluenceTitle" value="Jira Custom Field Analysis" />
+      </div>
+    </div>
+  </div>
+
+  <button class="btn-primary" id="startBtn" disabled>
+    ⏳ Connecting...
+  </button>
+</div>
+
+<!-- ✅ Load JS -->
+<script type="module" src="index.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "name": "jira-custom-field-analyzer",
+  "version": "1.0.0",
+  "description": "Analyze Jira custom fields using AI",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "forge build",
+    "deploy": "forge deploy",
+    "tunnel": "forge tunnel"
+  },
+  "dependencies": {
+    "@forge/api": "^2.0.0",
+    "@forge/events": "^0.4.0",
+    "@forge/kvs": "^1.6.0",
+    "@forge/resolver": "^1.5.0",
+    "exceljs": "^4.3.0"
+  },
+  "devDependencies": {
+    "@forge/cli": "^10.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
